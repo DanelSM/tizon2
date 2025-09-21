@@ -1,0 +1,22 @@
+.navbar {
+  display: flex;
+  justify-content: center;
+  padding: 1rem;
+  background: linear-gradient(135deg,#7a3e16,#d08c3d);
+  box-shadow: 0 4px 8px rgba(0,0,0,0.25);
+}
+
+.back-btn {
+  color: #fff8e6;
+  text-decoration: none;
+  font-weight: bold;
+  padding: 0.5rem 1rem;
+  border-radius: 8px;
+  background: linear-gradient(135deg,#9c4f1e,#e0a54f);
+  transition: transform 0.3s, background 0.3s;
+}
+
+.back-btn:hover {
+  background: linear-gradient(135deg,#b85c23,#f0b65a);
+  transform: scale(1.05);
+}

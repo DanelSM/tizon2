@@ -1,38 +1,90 @@
-.App {
+body {
+  margin: 0;
+  font-family: "Segoe UI", sans-serif;
+  /* Degradado más vivo: marrón oscuro → dorado */
+  background: linear-gradient(180deg,#8b4513 0%,#d7a15e 100%);
+  color: #3b2a1a;
+}
+
+.container {
+  padding: 1.5rem;
+}
+
+.home h1 {
   text-align: center;
+  font-size: 2.2rem;
+  color: #3e200f;
+  margin-top: 1rem;
+  text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+}
+.home p {
+  text-align: center;
+  color: #4b2b17;
+  margin-bottom: 2rem;
+  font-weight: 500;
 }
 
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
+.grid {
+  display: grid;
+  gap: 1rem;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
 }
 
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
+.card {
+  /* Marrón rojizo a ámbar brillante */
+  background: linear-gradient(135deg,#9c4f1e,#e0a54f);
+  color: #fff8e6;
+  padding: 1.5rem;
+  text-align: center;
+  border-radius: 14px;
+  font-weight: bold;
+  text-decoration: none;
+  font-size: 1.2rem;
+  box-shadow: 0 6px 12px rgba(0,0,0,0.35);
+  transition: transform .3s, box-shadow .3s, background .3s;
+}
+.card:hover {
+  transform: translateY(-4px) scale(1.05);
+  box-shadow: 0 8px 16px rgba(0,0,0,0.4);
+  background: linear-gradient(135deg,#b85c23,#f0b65a);
 }
 
-.App-header {
-  background-color: #282c34;
-  min-height: 100vh;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  font-size: calc(10px + 2vmin);
-  color: white;
+.category-page h2 {
+  text-align: center;
+  margin-bottom: 1rem;
+  font-size: 1.9rem;
+  color: #3e200f;
+  text-shadow: 1px 1px 3px rgba(0,0,0,0.25);
 }
 
-.App-link {
-  color: #61dafb;
+.category-page ul {
+  list-style: none;
+  padding: 0;
+  max-width: 520px;
+  margin: auto;
 }
 
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
+.category-page li {
+  background: linear-gradient(90deg,#9c4f1e,#c17e3a);
+  color: #fff8e6;
+  margin: 0.6rem 0;
+  padding: 0.9rem;
+  border-radius: 10px;
+  text-align: center;
+  font-weight: 500;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.25);
+}
+
+.sopas-section h3 {
+  text-align: center;
+  margin-top: 1.4rem;
+  color: #3e200f;
+  font-size: 1.3rem;
+  text-shadow: 1px 1px 3px rgba(0,0,0,0.2);
+}
+
+/* ✅ Responsive */
+@media (max-width: 600px) {
+  .card { font-size: 1rem; padding: 1rem; }
+  .category-page li { font-size: 0.95rem; }
 }
